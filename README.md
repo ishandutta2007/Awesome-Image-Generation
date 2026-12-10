@@ -12,6 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Image-Generation-Landscape?style=for-the-badge&color=green" alt="License"/></a>
   <a href="http://makeapullrequest.com"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=for-the-badge&logo=github&logoColor=white"/></a>
+  | **[FreeAIGenerator.ai](https://freeaigenerator.ai/)** | Browser-based AI image generation with no account, plus image-to-image editing and local MP4 trimming. | Free / Freemium (paid credit packs) | One free image per browser every 30 days; 30 trial credits after email verification | Independent |
 </p>
 
 ---
