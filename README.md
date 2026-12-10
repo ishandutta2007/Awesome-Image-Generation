@@ -35,7 +35,8 @@ Welcome to the **Image Generation Landscape**—a comprehensive, curated reposit
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
-| **[Seedream AI Studio](https://seedream4.video)** | Multi-model image generation with one-click Kling 2.1 video animation. | Paid plans start at $9.9/month | Daily free credits | ~$225B (ByteDance backing) |
+| **[Seedream AI Studio](https://seedream4.video)** | Multi-model image generation with one-click Kling 2.1 video animation. | Paid plans start at $9.9/month | Daily free credits 
+| **[FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/)** | Browser-based AI image generator with no sign-up: text to image, image to image up to 10 MiB, and local MP4 trimming that never uploads the clip. | Freemium; optional paid credit packs | One free image per browser every 30 days; 30 trial credits for 7 days after email verification | Independent || ~$225B (ByteDance backing) |
 | **[DALL-E 3 (OpenAI)](https://openai.com/index/dall-e-3/)** | Highly detailed and prompt-adherent image generation via ChatGPT. | Included in ChatGPT Plus ($20/month) or via API (starts at $0.040/image) | None | ~$150B valuation |
 | **[Midjourney](https://www.midjourney.com/)** | High-quality artistic image generation. | Paid plans start at $10/month | None | ~$200M annual revenue |
 | **[Recraft V3](https://www.recraft.ai/)** | Vector and raster AI image generator for designers. | Paid plans start at $10/month | Limited credits (public creations) | ~$50M valuation |
