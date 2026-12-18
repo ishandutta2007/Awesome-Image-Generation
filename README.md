@@ -84,6 +84,7 @@ Welcome to the **Image Generation Landscape**—a comprehensive, curated reposit
 - 🧩 **[RunAPI GPT Image 2 SDK](https://github.com/runapi-ai/gpt-image-2-sdk):** SDKs for building GPT Image 2 image-generation API workflows.
 - 🖼️ **[igly.ai](https://igly.ai):** AI image editing platform for background removal, inpainting, generative fill, and upscaling.
 - ⚡ **[Eimu](https://eimu.art):** Online GPT Image 2 & Nano Banana Pro generator - no relay station setup or API key required, sign in and download.
+- 🖼️ **[GrokImage](https://grokimage.org/):** Browser-based AI image generator with a daily free preview, pay-as-you-go never-expiring credit packs, and SFW-compliant output.
 
 ---
 
