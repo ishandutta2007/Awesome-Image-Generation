@@ -54,6 +54,7 @@ Welcome to the **Image Generation Landscape**—a comprehensive, curated reposit
 | **[flux](https://github.com/black-forest-labs/flux)** | [![Stars](https://img.shields.io/github/stars/black-forest-labs/flux?style=social&color=white)](https://github.com/black-forest-labs/flux/stargazers) | Official repo of FLUX.1 models by Black Forest Labs |
 | **[Janus](https://github.com/deepseek-ai/Janus)** | [![Stars](https://img.shields.io/github/stars/deepseek-ai/Janus?style=social&color=white)](https://github.com/deepseek-ai/Janus/stargazers) | DeepSeek's unified autoregressive framework for multimodal understanding and generation |
 | **[UNIT](https://github.com/mingyuliutw/UNIT)** | [![Stars](https://img.shields.io/github/stars/mingyuliutw/UNIT?style=social&color=white)](https://github.com/mingyuliutw/UNIT/stargazers) | Unsupervised Image-to-Image Translation networks |
+| **[Nexior](https://github.com/AceDataCloud/Nexior)** | [![Stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=social&color=white)](https://github.com/AceDataCloud/Nexior/stargazers) | MIT-licensed self-hostable image workspace; inference uses an Ace Data Cloud API key. |
 
 ---
 
